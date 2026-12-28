@@ -1,11 +1,14 @@
 <p align="center"><img src="screenshots/logo.png" alt="Jan 2026 logo" width="96"></p>
 <h1 align="center">Jan 2026</h1>
 <p align="center">Open-source desktop ChatGPT alternative that downloads and runs LLMs fully offline on Windows</p>
+<p align="center"><b>Jan 2026 0.8.8 — free download for Windows 10/11 (full version, offline installer, x64) · Updated December 2026</b></p>
 <p align="center">
   <img alt="License" src="https://img.shields.io/badge/license-BSD--3--Clause-blue">
   <img alt="Windows" src="https://img.shields.io/badge/Windows-10%20%7C%2011-0078D6">
   <img alt="Version" src="https://img.shields.io/badge/version-0.8.8-informational">
 </p>
+
+<p align="center"><a href="#screenshots">Screenshots</a> · <a href="#features">Features</a> · <a href="#how-to-install">How to install</a> · <a href="#requirements">Requirements</a> · <a href="#faq">FAQ</a></p>
 
 <p align="center">
   <a href="https://software-expert.cc/download_jan-2026"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
@@ -21,33 +24,34 @@ On Windows the app supports Windows 10 and higher with x64 processors that have 
 
 ## Screenshots
 
-![Jan desktop app on the start screen with the navigation sidebar for Chats, Projects, Hub and Settings, the project list and a prompt suggestion list](screenshots/jan_main_window.jpg)
+![Jan desktop app on the start screen with the navigation sidebar for Chats, Projects, Hub and Settings, the project list and a prompt suggestion list](screenshots/jan-2026-2.jpg)
 
-![Jan chat with the Travel Planner assistant answering a three-day Singapore itinerary, favorites and recents threads in the left sidebar](screenshots/jan_assistant_chat.jpg)
+![Jan chat with the Travel Planner assistant answering a three-day Singapore itinerary, favorites and recents threads in the left sidebar](screenshots/jan-2026-1.jpg)
 
 <p align="center">
   <a href="https://software-expert.cc/download_jan-2026"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
 </p>
 
-## What's inside
+## Features
+
 
 - **Local models through llama.cpp:** The bundled llama.cpp engine runs GGUF models on CPU, NVIDIA, AMD and Intel Arc GPUs. Version 0.7.0 adds an MoE expert GPU cache for mixture-of-experts models and speculative decoding controls for draft sampling and batch size.
-
 - **Built-in model Hub:** The Hub lists downloadable models and shows whether each one fits your hardware, so you pick a size your GPU can hold instead of guessing. Downloads resume and live inside the Jan data folder.
-
 - **Assistants and projects:** Assistants carry their own prompt, model and parameters; projects group threads and attach files. You can switch assistants per chat and keep separate workspaces for different kinds of work.
-
 - **Cloud providers alongside local ones:** OpenAI, Anthropic, Google, Azure, Groq, Mistral, Hugging Face, OpenRouter and any OpenAI-compatible endpoint can be added with a key or a base URL, and each model keeps its own sampling settings.
-
 - **OpenAI-compatible local API server:** Settings > Local API Server starts an endpoint on 127.0.0.1:1337 that answers /v1/chat/completions, so existing SDKs and tools can point at your machine. Binding to 0.0.0.0 requires an API key.
-
 - **Tools, MCP servers and web search:** Jan ships built-in web search and page fetch tools and can attach MCP servers for extra tools. Since 0.8.8 every endpoint has to opt in to server-side tool execution before the local API runs MCP tools on its behalf.
-
 - **Client integrations:** The app documents integrations for Claude Code and OpenClaw, hands out its models through the local API, and lets extensions add their own tools, with sign-in endpoints restricted to http and https addresses.
-
 - **Private by default:** Threads, downloaded models, settings and logs sit in %APPDATA%\Jan\data. Inference against a local model never touches the network, and 0.8.8 tightens file paths and browser-origin checks around the parts that listen for requests.
 
-## How it works
+## What's new in 0.8.8
+
+- **Local models through llama.cpp**
+- **Built-in model Hub**
+- **Assistants and projects**
+- **Cloud providers alongside local ones**
+
+## How to install
 
 1. Download the Windows installer for your architecture (Jan_0.8.8_x64-setup.exe or the ARM64 build) and run it. The wizard installs into your user profile, no admin rights needed for the default path.
 2. Launch Jan. On first start the app downloads its default foundation model; wait for the progress to finish or pick a smaller model in the Hub if bandwidth or VRAM is tight.
@@ -133,6 +137,14 @@ Local models do: once the model file is downloaded, chat, assistants, projects a
 
 </details>
 
+<details>
+<summary>Where can I download Jan 2026 for Windows 11/10?</summary>
+
+Use the download button on this page — it opens the Jan 2026 0.8.8 offline installer guide for Windows 10/11 (x64) with system requirements, screenshots and FAQ. Keywords: jan 2026 free download, jan 2026 download for Windows.
+
+</details>
+
+
 ## Notes
 
 Independent build. This Windows package was assembled by independent maintainers and is not an official release from the vendor named above. Product names and logos belong to their owners, and nothing here implies endorsement. The build is provided as is, without warranty of any kind.
@@ -140,6 +152,13 @@ Independent build. This Windows package was assembled by independent maintainers
 <p align="center">
   <a href="https://software-expert.cc/download_jan-2026"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
 </p>
+
+
+*Search tags: jan 2026 · jan 2026 free download · jan 2026 full version · jan 2026 offline installer · jan 2026 windows 11 · jan 2026 windows 10 · jan 2026 setup · jan 2026 x64*
+
+## Credits
+
+This guide and its screenshots were prepared by independent maintainers. Windows is a trademark of Microsoft Corporation. All product names, logos, and brands are property of their respective owners.
 
 ## License
 
