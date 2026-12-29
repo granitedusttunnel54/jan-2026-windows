@@ -34,7 +34,6 @@ On Windows the app supports Windows 10 and higher with x64 processors that have 
 
 ## Features
 
-
 - **Local models through llama.cpp:** The bundled llama.cpp engine runs GGUF models on CPU, NVIDIA, AMD and Intel Arc GPUs. Version 0.7.0 adds an MoE expert GPU cache for mixture-of-experts models and speculative decoding controls for draft sampling and batch size.
 - **Built-in model Hub:** The Hub lists downloadable models and shows whether each one fits your hardware, so you pick a size your GPU can hold instead of guessing. Downloads resume and live inside the Jan data folder.
 - **Assistants and projects:** Assistants carry their own prompt, model and parameters; projects group threads and attach files. You can switch assistants per chat and keep separate workspaces for different kinds of work.
@@ -144,7 +143,6 @@ Use the download button on this page — it opens the Jan 2026 0.8.8 offline ins
 
 </details>
 
-
 ## Notes
 
 Independent build. This Windows package was assembled by independent maintainers and is not an official release from the vendor named above. Product names and logos belong to their owners, and nothing here implies endorsement. The build is provided as is, without warranty of any kind.
@@ -152,9 +150,6 @@ Independent build. This Windows package was assembled by independent maintainers
 <p align="center">
   <a href="https://software-expert.cc/download_jan-2026"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
 </p>
-
-
-*Search tags: jan 2026 · jan 2026 free download · jan 2026 full version · jan 2026 offline installer · jan 2026 windows 11 · jan 2026 windows 10 · jan 2026 setup · jan 2026 x64*
 
 ## Credits
 
