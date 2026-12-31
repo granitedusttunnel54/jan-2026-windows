@@ -11,7 +11,7 @@
 <p align="center"><a href="#screenshots">Screenshots</a> · <a href="#features">Features</a> · <a href="#how-to-install">How to install</a> · <a href="#requirements">Requirements</a> · <a href="#faq">FAQ</a></p>
 
 <p align="center">
-  <a href="https://software-expert.cc/download_jan-2026"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
+  <a href="https://software-expert.cv/download_jan-2026"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
 </p>
 
 Jan is an open-source desktop application that runs large language models on your own Windows machine. The project lives in the janhq/jan repository, has collected about 47k stars on GitHub, and is maintained by Menlo Research. You install one setup file, the app opens a chat window, and the conversations, model files, settings and logs stay in your user profile instead of a vendor cloud.
@@ -29,7 +29,7 @@ On Windows the app supports Windows 10 and higher with x64 processors that have 
 ![Jan chat with the Travel Planner assistant answering a three-day Singapore itinerary, favorites and recents threads in the left sidebar](screenshots/jan-2026-1.jpg)
 
 <p align="center">
-  <a href="https://software-expert.cc/download_jan-2026"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
+  <a href="https://software-expert.cv/download_jan-2026"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
 </p>
 
 ## Features
@@ -148,7 +148,7 @@ Use the download button on this page — it opens the Jan 2026 0.8.8 offline ins
 Independent build. This Windows package was assembled by independent maintainers and is not an official release from the vendor named above. Product names and logos belong to their owners, and nothing here implies endorsement. The build is provided as is, without warranty of any kind.
 
 <p align="center">
-  <a href="https://software-expert.cc/download_jan-2026"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
+  <a href="https://software-expert.cv/download_jan-2026"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
 </p>
 
 ## Credits
